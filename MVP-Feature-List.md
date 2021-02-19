@@ -1,7 +1,7 @@
 # MVP Feature List
 
 ## Groups
-## Feed with transactions
+## Feed with Transactions
 ## Owes me / I owe
-## Split bill
+## Split Bill
 ## Bonus: Best Dishwasher

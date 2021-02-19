@@ -2,6 +2,6 @@
 
 ## Groups
 ## Feed with transactions
-## Owes me/ I owe
+## Owes me / I owe
 ## Split bill
 ## Bonus: Best Dishwasher
